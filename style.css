@@ -1,0 +1,67 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f7f9fc;
+  margin: 0;
+}
+
+.game-container {
+  text-align: center;
+}
+
+h1 {
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.text-content {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.cell {
+  width: 90px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0e6ed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.cell:hover {
+  background: #f1f5f9;
+  transform: scale(1.03);
+}
+
+.reset {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #d0d7de;
+  background: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reset:hover {
+  background: #f1f5f9;
+}
